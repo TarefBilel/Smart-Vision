@@ -1,0 +1,11 @@
+image_processing:
+  input_path: /home/bilel/Projects/Smart-Vision/data/input/images/Book_image.jpeg
+  t_lower: 50
+  t_upper: 150
+  kernel_size : 5
+
+video_processing:
+  input_path: /home/bilel/Projects/Smart-Vision/data/input/videos/Book_video.mp4
+  output_frames: /home/bilel/Projects/Smart-Vision/data/output_frames/Frame
+
+output_path: /home/bilel/Projects/Smart-Vision/data/output/
